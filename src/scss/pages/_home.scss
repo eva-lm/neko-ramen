@@ -96,7 +96,7 @@
   }
 }
 
-// Si el usuario tiene activado "reducir movimiento" en su sistema, paramos la animación
+// Cuando el usuario tiene activado "reducir movimiento" en su sistema, paramos la animación (accesibilidad)
 @media (prefers-reduced-motion: reduce) {
   .hero__kanjis-animated {
     animation: none;

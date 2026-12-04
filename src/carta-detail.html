@@ -18,19 +18,15 @@
   <body>
     <div class="vh-100">
       <include src="src/header.html"></include>
-      <main>
+      <!-- <main>
         <div class="container">
-          <article class="carta">
+          <article class="detail">
             <section>
             <h2>Chef's Special Ramen</h2>
-
-
               <div class="border-top">
                 <div
-                  class="carta__tabs-content bg-ruido-darkcream"
-              
-                >
-                    <div class="carta__tabs-content-grid-card">
+                  class="bg-ruido-darkcream detail__content">
+                    <div class="detail__card">
                   <div class="img-container">
                         <img
                           src="./img/ramen-chef.png"
@@ -51,7 +47,107 @@
             </section>
           </article>
         </div>
-      </main>
+      </main> -->
+      
+      <main class="detail">
+  <div class="container">
+    <nav class="detail__breadcrumb" aria-label="Ruta de navegación">
+      <a href="./carta.html">← Volver a la carta</a>
+    </nav>
+
+    <!-- Banner con Dirección de Arte (Art Direction) -->
+    <section class="detail__banner">
+      <picture>
+        <!-- Móvil: encuadre cuadrado centrado en el bol y los palillos -->
+        <source
+          media="(max-width: 767px)"
+          srcset="./img/ramen-detail-mobile.jpg?as=avif&width=450 1x, ./img/ramen-detail-mobile.jpg?as=avif&width=750 2x"
+          type="image/avif"
+        />
+        <source
+          media="(max-width: 767px)"
+          srcset="./img/ramen-detail-mobile.jpg?as=webp&width=450 1x, ./img/ramen-detail-mobile.jpg?as=webp&width=750 2x"
+          type="image/webp"
+        />
+        <source
+          media="(max-width: 767px)"
+          srcset="./img/ramen-detail-mobile.jpg?as=jpg&width=750"
+          type="image/jpeg"
+        />
+
+        <!-- Escritorio: encuadre panorámico con ambiente del local -->
+        <source
+          media="(min-width: 768px)"
+          srcset="./img/ramen-detail-wide.jpg?as=avif&width=800 800w, ./img/ramen-detail-wide.jpg?as=avif&width=1200 1200w"
+          sizes="(max-width: 1200px) 100vw, 1200px"
+          type="image/avif"
+        />
+        <source
+          media="(min-width: 768px)"
+          srcset="./img/ramen-detail-wide.jpg?as=webp&width=800 800w, ./img/ramen-detail-wide.jpg?as=webp&width=1200 1200w"
+          sizes="(max-width: 1200px) 100vw, 1200px"
+          type="image/webp"
+        />
+        <img
+          src="./img/ramen-detail-wide.jpg?as=jpg&width=1200"
+          width="1200"
+          height="675"
+          alt="Bol de Chef's Special Ramen humeante en la barra de Neko Ramen"
+        />
+      </picture>
+
+      <div class="detail__banner-overlay">
+        <span class="detail__tag">Especialidad de la casa</span>
+        <h1>Chef's Special Ramen</h1>
+      </div>
+    </section>
+
+    <!-- Tarjeta principal del plato -->
+    <article class="detail__card">
+      <div class="detail__bowl">
+        <picture>
+          <source
+            srcset="./img/ramen-chef.png?as=avif&width=260 1x, ./img/ramen-chef.png?as=avif&width=520 2x"
+            type="image/avif"
+          />
+          <source
+            srcset="./img/ramen-chef.png?as=webp&width=260 1x, ./img/ramen-chef.png?as=webp&width=520 2x"
+            type="image/webp"
+          />
+          <img
+            src="./img/ramen-chef.png?as=png&width=520"
+            width="600"
+            height="592"
+            alt="Vista cenital del Chef's Special Ramen"
+          />
+        </picture>
+      </div>
+
+      <div class="detail__content">
+        <div class="detail__header-row">
+          <h2>Chef's Special Ramen</h2>
+          <p class="detail__price">15,50 €</p>
+        </div>
+
+        <p class="detail__description">
+          Nuestro tazón insignia con triple caldo elaborado a fuego lento durante 15 horas, cerdo asado en su jugo y toppings premium seleccionados a diario.
+        </p>
+
+        <ul class="detail__specs">
+          <li><strong>Caldo:</strong> Triple caldo tradicional (15 h de cocción)</li>
+          <li><strong>Toppings:</strong> Cerdo chashu braseado, huevo marinado, narutomaki, bambú menma, alga nori, maíz dulce y cebollino</li>
+          <li><strong>Fideos:</strong> Artesanales de trigo elaborados en nuestro obrador</li>
+          <li><strong>Alérgenos:</strong> Gluten, huevo, soja y sésamo</li>
+        </ul>
+
+        <div class="detail__actions">
+          <a href="./index.html#reserva" class="button-secondary">Reservar mesa</a>
+          <a href="./carta.html" class="button-outline">Ver más platos</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
       <include src="src/footer.html"></include>
     </div>
   </body>
