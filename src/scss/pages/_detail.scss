@@ -1,27 +1,21 @@
 @use "../base/variables";
 .detail {
-  padding-block: 2rem 4rem;
+  padding-block: 2rem;
 
   &__breadcrumb {
     margin-bottom: 1rem;
-
-    a {
-      color: #8a2620;
-      font-weight: 600;
-      text-decoration: none;
-
-      &:hover {
-        text-decoration: underline;
-      }
-    }
+    display: flex;
+    justify-content: flex-end;
   }
-
+  &__content {
+    padding: 3rem;
+  }
   &__banner {
     position: relative;
     border-radius: 16px;
     overflow: hidden;
     margin-bottom: 2rem;
-    max-height: 420px;
+    max-height: 400px;
 
     picture,
     img {
@@ -44,19 +38,19 @@
         rgba(20, 14, 10, 0.78) 0%,
         rgba(20, 14, 10, 0.1) 65%
       );
-      color: #fff;
+      color: variables.$white;
 
       h1 {
         margin: 0.35rem 0 0;
-        color: #fff;
+        color: variables.$white;
       }
     }
   }
 
   &__tag {
     align-self: flex-start;
-    background-color: #d02d2a;
-    color: #fff;
+    background-color: variables.$primary;
+    color: variables.$white;
     font-size: 0.8rem;
     font-weight: 600;
     padding: 0.25rem 0.75rem;
@@ -66,19 +60,16 @@
   }
 
   &__card {
-    background-color: #f7f2ea;
-    border-radius: 16px;
+    background-color: variables.$bg;
+    border-radius: 15px;
     padding: 2rem;
     display: grid;
     gap: 2rem;
     align-items: center;
-
-    @media (min-width: 768px) {
-      grid-template-columns: 260px 1fr;
-    }
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
   }
 
-  &__bowl {
+  &__img-container {
     display: flex;
     justify-content: center;
 
@@ -96,29 +87,34 @@
     align-items: baseline;
     gap: 1rem;
     margin-bottom: 0.75rem;
-
-    h2 {
-      margin: 0;
-    }
   }
 
   &__price {
     font-size: 1.4rem;
     font-weight: 700;
-    color: #d02d2a;
+    color: variables.$primary;
     margin: 0;
   }
 
   &__specs {
-    margin: 1.25rem 0 1.75rem;
-    padding-left: 1.2rem;
-    display: grid;
-    gap: 0.45rem;
+    li {
+      margin-block: 0.7rem;
+    }
   }
 
   &__actions {
     display: flex;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .detail {
+    &__card {
+      grid-template-columns: 260px 1fr;
+    }
   }
 }

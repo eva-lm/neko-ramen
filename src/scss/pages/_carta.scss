@@ -1,7 +1,7 @@
 @use "../base/variables";
 
 .carta {
-  padding-top: 3rem;
+  padding-block: 3rem;
   h1 {
     margin: 0;
   }
@@ -16,13 +16,14 @@
       &-card {
         border-radius: 15px;
         background-color: variables.$bg;
-        padding: 1rem;
+        padding: 2rem;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
         &-link {
           display: flex;
+          align-items: center;
           justify-content: space-between;
         }
         .price {

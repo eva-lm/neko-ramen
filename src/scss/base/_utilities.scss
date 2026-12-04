@@ -3,7 +3,9 @@
 .bg-primary {
   background-color: variables.$primary;
 }
-button {
+button,
+.button {
+  display: inline;
   padding: 0.7rem 2rem;
   font-size: 1rem;
   border-radius: 25px;
@@ -47,6 +49,7 @@ a {
 .link-primary {
   color: variables.$black;
   font-weight: 600;
+  border-bottom: solid 1px variables.$black;
   &:hover {
     color: variables.$primary;
     border-bottom: solid 1px variables.$primary;
