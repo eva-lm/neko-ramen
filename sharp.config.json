@@ -1,0 +1,15 @@
+
+{
+  "jpeg": {
+    "quality": 75
+  },
+  "webp": {
+    "quality": 75
+  },
+  "avif": { 
+    "quality": 70 
+},
+  "png": {
+    "palette": true
+  }
+}
