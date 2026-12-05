@@ -8,7 +8,7 @@
     justify-content: flex-end;
   }
   &__content {
-    padding: 3rem;
+    padding: 0.5rem;
   }
   &__banner {
     position: relative;
@@ -115,6 +115,9 @@
   .detail {
     &__card {
       grid-template-columns: 260px 1fr;
+    }
+    &__content {
+      padding: 2rem;
     }
   }
 }
